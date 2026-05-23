@@ -1,0 +1,37 @@
+# Secrets and environment
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+.turbo/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.claude/
+*.tsbuildinfo
+
+# OS
+.DS_Store
+Thumbs.db
